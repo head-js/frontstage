@@ -1,0 +1,16 @@
+{
+  "name": "@head/frontstage-utils",
+  "version": "0.1.0",
+  "description": "",
+  "author": "hbrls",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    "./ready": "./src/ready.js"
+  },
+  "scripts": {
+  },
+  "dependencies": {
+    "vanilla.js": "0.2.11"
+  }
+}

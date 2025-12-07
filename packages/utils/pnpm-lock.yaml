@@ -1,0 +1,22 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      vanilla.js:
+        specifier: 0.2.11
+        version: 0.2.11
+
+packages:
+
+  vanilla.js@0.2.11:
+    resolution: {integrity: sha512-kNYfU1nHPQgtxPFqF1KGxg6KnG2/rkQu5IQTq7jsRdEWW0kFOLwcG/lZRTj2VPUMfA+JiRTc/hQwMZzoMBlEHg==}
+
+snapshots:
+
+  vanilla.js@0.2.11: {}

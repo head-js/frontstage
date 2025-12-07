@@ -1,5 +1,6 @@
 import ts2iso from 'vanilla.js/date/ts2iso';
-import $ready from '../utils/ready';
+import $ready from '@head/frontstage-utils/ready';
+import { showColumn, listArticlesOfColumn } from './service';
 
 
 function parseId($a) {
@@ -34,6 +35,20 @@ $ready(async (Ajv, jsonata, { from, fromEvent, lastValueFrom, mergeMap, map, sha
   // console.log(jsonata);
 
   const backstage = window.backstage;
+
+  backstage.route('GET', '/columns/:columnId', async (ctx, next) => {
+    const { columnId } = ctx.params;
+    const res = await showColumn(columnId);
+    ctx.body = { code: 0, message: 'ok', data: res.data };
+    next();
+  });
+
+  backstage.route('GET', '/columns/:columnId/articles', async (ctx, next) => {
+    const { columnId, pageNo = 1, pageSize = 10 } = ctx.params;
+    const res = await listArticlesOfColumn(columnId, pageNo, pageSize);
+    ctx.body = { code: 0, message: 'ok', data: res.data };
+    next();
+  });
 
   backstage.route('GET', '/columns/:columnId/articles-subscriber', async (ctx, next) => {
     const { columnId } = ctx.params;

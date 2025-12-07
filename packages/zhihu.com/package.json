@@ -1,6 +1,6 @@
 {
-  "name": "@head/frontstage",
-  "version": "0.1.0",
+  "name": "@head/frontstage-zhihu",
+  "version": "0.1.1",
   "description": "",
   "author": "hbrls",
   "license": "MIT",
@@ -9,6 +9,7 @@
     "build": "ANALYZE=1 webpack --config=webpack.config.js"
   },
   "dependencies": {
+    "@head/frontstage-utils": "workspace:*",
     "vanilla.js": "0.2.11"
   },
   "devDependencies": {
