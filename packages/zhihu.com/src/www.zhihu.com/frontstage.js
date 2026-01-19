@@ -50,7 +50,7 @@ $ready(async (Ajv, jsonata, { from, fromEvent, lastValueFrom, mergeMap, map, sha
     next();
   });
 
-  backstage.route('GET', '/columns/:columnId/articles-subscriber', async (ctx, next) => {
+  backstage.route('POST', '/columns/:columnId/articles-subscriber', async (ctx, next) => {
     const { columnId } = ctx.params;
     const expectUrl = `https://www.zhihu.com/column/${columnId}`;
     const acturalUrl = `${window.location.origin}${window.location.pathname}`;

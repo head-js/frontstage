@@ -6,7 +6,7 @@
   "license": "MIT",
   "main": "index.js",
   "scripts": {
-    "build": "ANALYZE=1 webpack --config=webpack.config.js"
+    "build": "webpack --config=webpack.config.js"
   },
   "dependencies": {
     "@head/frontstage-utils": "workspace:*",
