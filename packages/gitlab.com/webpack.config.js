@@ -5,7 +5,7 @@ const BannerPlugin = require('webpack/lib/BannerPlugin');
 
 
 const services = [
-  { name: 'gitlab.com', version: '0.1.0', match: 'https://gitlab.com/*' },
+  { name: 'gitlab.com', version: '0.1.1', match: 'https://gitlab.yingxiaohua.com/*' },
 ];
 
 

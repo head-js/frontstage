@@ -6,7 +6,9 @@ import $ready from '@head/frontstage-utils/ready';
 // 用户配置区：在此增删需要监控 MR 的项目（group = 群组, repo = 仓库名）
 // =====================================================================
 const repos = [
-  { group: '<your-group>', repo: '<your-repo>' },
+  { group: 'jingyingzi-shengsheng', repo: 'mall-view-consumer' },
+  { group: 'jingyingzi-shengsheng', repo: 'mall-view-platform' },
+  { group: 'xiaoheng-shanghai-front', repo: 'xuanwu-android-yxh' },
 ];
 // =====================================================================
 

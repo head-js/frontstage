@@ -3,10 +3,10 @@
 // @namespace   https://lisite.de
 // @updateURL   TODO
 // @downloadURL TODO
-// @version     0.1.0
+// @version     0.1.1
 // @description Frontstage
 // @author      hbrls
-// @match       https://gitlab.com/*
+// @match       https://gitlab.yingxiaohua.com/*
 // @icon        data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEKLAAAAAABAAEAAAICTAEA0w==
 // @grant       none
 // @run-at      document-idle
@@ -224,13 +224,15 @@ async function $ready(fn, vendors) {
 // 用户配置区：在此增删需要监控 MR 的项目（group = 群组, repo = 仓库名）
 // =====================================================================
 const repos = [
-  { group: '<your-group>', repo: '<your-repo>' },
+  { group: 'jingyingzi-shengsheng', repo: 'mall-view-consumer' },
+  { group: 'jingyingzi-shengsheng', repo: 'mall-view-platform' },
+  { group: 'xiaoheng-shanghai-front', repo: 'xuanwu-android-yxh' },
 ];
 // =====================================================================
 
 const TIME_PICTURE = '[M01]-[D01] [H01]:[m01]';
 
-const expression = `$map($, function($v) {
+const expression = `$append([], $map($, function($v) {
   {
     "iid": $v.iid,
     "title": $v.title,
@@ -242,7 +244,7 @@ const expression = `$map($, function($v) {
     "createdAt": $fromMillis($toMillis($v.created_at), '${TIME_PICTURE}'),
     "updatedAt": $fromMillis($toMillis($v.updated_at), '${TIME_PICTURE}')
   }
-})[]`;
+}))`;
 
 
 function escapeHtml(value) {
