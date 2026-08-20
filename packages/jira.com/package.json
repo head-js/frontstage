@@ -1,0 +1,20 @@
+{
+  "name": "@head/frontstage-jira",
+  "version": "0.1.0",
+  "description": "",
+  "author": "hbrls",
+  "license": "MIT",
+  "main": "index.js",
+  "scripts": {
+    "build": "ANALYZE=1 webpack --config=webpack.config.js"
+  },
+  "dependencies": {
+    "@head/frontstage-utils": "workspace:*",
+    "vanilla.js": "0.2.11"
+  },
+  "devDependencies": {
+    "webpack": "5.74.0",
+    "webpack-chain": "6.5.1",
+    "webpack-cli": "4.7.2"
+  }
+}
